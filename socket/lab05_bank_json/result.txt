@@ -1,0 +1,11 @@
+сервер
+
+Bank server on port 9092
+client ('127.0.0.1', 54937)
+
+клиент
+
+Action (balance / deposit / withdraw): balance
+Balance: 0
+
+

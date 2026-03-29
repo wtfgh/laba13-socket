@@ -1,0 +1,13 @@
+сервер
+
+server is listening
+new client accepted ('127.0.0.1', 62479)
+received 2
+received exit
+client left, waiting for next
+
+клиент
+
+message (exit to quit): 2
+echo 2
+message (exit to quit): exit
